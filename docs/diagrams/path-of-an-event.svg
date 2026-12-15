@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" width="760" height="240" role="img" aria-labelledby="title" font-size="13">
+  <title id="title">Events go through one hub, and a facade gives only its events</title>
+  <style>
+    svg { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .bg { fill: #ffffff; }
+    .ink { fill: #1f2328; }
+    .quiet { fill: #59636e; }
+    .line { stroke: #818b98; fill: none; }
+    .head { fill: #818b98; }
+    .main { stroke: #0969da; fill: #0969da; fill-opacity: 0.12; }
+    .stop { stroke: #cf222e; fill: none; }
+    .stop-head { fill: #cf222e; }
+    .tint { fill: #f6f8fa; stroke: #818b98; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      .ink { fill: #e6edf3; }
+      .quiet { fill: #9198a1; }
+      .line { stroke: #6e7681; }
+      .head { fill: #6e7681; }
+      .main { stroke: #4493f8; fill: #4493f8; }
+      .stop { stroke: #f85149; }
+      .stop-head { fill: #f85149; }
+      .tint { fill: #161b22; stroke: #6e7681; }
+    }
+  </style>
+  <rect class="bg" width="100%" height="100%"/>
+  <defs>
+    <marker id="events-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" class="head"/>
+    </marker>
+  </defs>
+  <text x="24" y="32" font-size="15" font-weight="600" class="ink">Events go through one hub, and a facade gives only its events</text>
+  <g class="line" stroke-width="1.25">
+    <path d="M184 100H208" marker-end="url(#events-arrow)"/>
+    <path d="M184 188H208" marker-end="url(#events-arrow)"/>
+    <path d="M368 100H392" marker-end="url(#events-arrow)"/>
+    <path d="M368 188H392" marker-end="url(#events-arrow)"/>
+    <path d="M552 100H576" marker-end="url(#events-arrow)"/>
+    <path d="M552 188H576" marker-end="url(#events-arrow)"/>
+  </g>
+  <g>
+    <rect x="24" y="72" width="160" height="56" rx="8" class="line" stroke-width="1.25"/>
+    <text x="104" y="96" text-anchor="middle" font-weight="600" class="ink">Repository action</text>
+    <text x="104" y="112" text-anchor="middle" font-size="11.5" class="quiet">sends after the commit</text>
+  </g>
+  <g>
+    <rect x="24" y="160" width="160" height="56" rx="8" class="line" stroke-width="1.25"/>
+    <text x="104" y="184" text-anchor="middle" font-weight="600" class="ink">Use case</text>
+    <text x="104" y="200" text-anchor="middle" font-size="11.5" class="quiet">sends events</text>
+  </g>
+  <g>
+    <rect x="208" y="72" width="160" height="144" rx="8" class="main" stroke-width="2"/>
+    <text x="288" y="112" text-anchor="middle" font-weight="600" class="ink">Event hub</text>
+    <text x="288" y="136" text-anchor="middle" font-size="11.5" class="ink">Internal, one for</text>
+    <text x="288" y="152" text-anchor="middle" font-size="11.5" class="ink">all of the backend.</text>
+    <text x="288" y="168" text-anchor="middle" font-size="11.5" class="ink">One stream for</text>
+    <text x="288" y="184" text-anchor="middle" font-size="11.5" class="ink">each subscriber.</text>
+  </g>
+  <g>
+    <rect x="392" y="72" width="160" height="56" rx="8" class="line" stroke-width="1.25"/>
+    <text x="472" y="96" text-anchor="middle" font-weight="600" class="ink">Products facade</text>
+    <text x="472" y="112" text-anchor="middle" font-size="11.5" class="quiet">only Products events</text>
+  </g>
+  <g>
+    <rect x="392" y="160" width="160" height="56" rx="8" class="line" stroke-width="1.25"/>
+    <text x="472" y="184" text-anchor="middle" font-weight="600" class="ink">Orders facade</text>
+    <text x="472" y="200" text-anchor="middle" font-size="11.5" class="quiet">only Orders events</text>
+  </g>
+  <g>
+    <rect x="576" y="72" width="160" height="56" rx="8" class="line" stroke-width="1.25" stroke-dasharray="4 4"/>
+    <text x="656" y="96" text-anchor="middle" font-weight="600" class="ink">UI subscriber</text>
+    <text x="656" y="112" text-anchor="middle" font-size="11.5" class="quiet">gets its own stream</text>
+  </g>
+  <g>
+    <rect x="576" y="160" width="160" height="56" rx="8" class="line" stroke-width="1.25" stroke-dasharray="4 4"/>
+    <text x="656" y="184" text-anchor="middle" font-weight="600" class="ink">UI subscriber</text>
+    <text x="656" y="200" text-anchor="middle" font-size="11.5" class="quiet">gets its own stream</text>
+  </g>
+</svg>

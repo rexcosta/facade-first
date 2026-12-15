@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 288" width="760" height="288" role="img" aria-labelledby="title" font-size="13">
+  <title id="title">Clear all stops the requests before it erases data</title>
+  <style>
+    svg { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .bg { fill: #ffffff; }
+    .ink { fill: #1f2328; }
+    .quiet { fill: #59636e; }
+    .line { stroke: #818b98; fill: none; }
+    .head { fill: #818b98; }
+    .main { stroke: #0969da; fill: #0969da; fill-opacity: 0.12; }
+    .stop { stroke: #cf222e; fill: none; }
+    .stop-head { fill: #cf222e; }
+    .tint { fill: #f6f8fa; stroke: #818b98; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1117; }
+      .ink { fill: #e6edf3; }
+      .quiet { fill: #9198a1; }
+      .line { stroke: #6e7681; }
+      .head { fill: #6e7681; }
+      .main { stroke: #4493f8; fill: #4493f8; }
+      .stop { stroke: #f85149; }
+      .stop-head { fill: #f85149; }
+      .tint { fill: #161b22; stroke: #6e7681; }
+    }
+  </style>
+  <rect class="bg" width="100%" height="100%"/>
+  <defs>
+    <marker id="clear-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" class="head"/>
+    </marker>
+  </defs>
+  <text x="24" y="32" font-size="15" font-weight="600" class="ink">Clear all stops the requests before it erases data</text>
+  <g class="line" stroke-width="1.25">
+    <path d="M184 108H208" marker-end="url(#clear-arrow)"/>
+    <path d="M368 108H392" marker-end="url(#clear-arrow)"/>
+    <path d="M552 108H576" marker-end="url(#clear-arrow)"/>
+    <path d="M104 152V184"/>
+  </g>
+  <g>
+    <rect x="24" y="64" width="160" height="88" rx="8" class="main" stroke-width="2"/>
+    <text x="40" y="88" font-weight="600" class="ink">1. Stop</text>
+    <text x="40" y="108" font-size="11.5" class="ink">Cancel the requests</text>
+    <text x="40" y="124" font-size="11.5" class="ink">and the sync. Wait</text>
+    <text x="40" y="140" font-size="11.5" class="ink">until they stop.</text>
+  </g>
+  <g>
+    <rect x="208" y="64" width="160" height="88" rx="8" class="line" stroke-width="1.25"/>
+    <text x="224" y="88" font-weight="600" class="ink">2. Erase database</text>
+    <text x="224" y="108" font-size="11.5" class="quiet">One action, through</text>
+    <text x="224" y="124" font-size="11.5" class="quiet">the single writer.</text>
+  </g>
+  <g>
+    <rect x="392" y="64" width="160" height="88" rx="8" class="line" stroke-width="1.25"/>
+    <text x="408" y="88" font-weight="600" class="ink">3. Erase storage</text>
+    <text x="408" y="108" font-size="11.5" class="quiet">The user keys of the</text>
+    <text x="408" y="124" font-size="11.5" class="quiet">key-value store,</text>
+    <text x="408" y="140" font-size="11.5" class="quiet">and files.</text>
+  </g>
+  <g>
+    <rect x="576" y="64" width="160" height="88" rx="8" class="line" stroke-width="1.25"/>
+    <text x="592" y="88" font-weight="600" class="ink">4. Discard</text>
+    <text x="592" y="108" font-size="11.5" class="quiet">All paginators and</text>
+    <text x="592" y="124" font-size="11.5" class="quiet">cached responses. Then</text>
+    <text x="592" y="140" font-size="11.5" class="quiet">send a cleared event.</text>
+  </g>
+  <g>
+    <rect x="24" y="184" width="712" height="80" rx="8" class="tint" stroke-width="1.25"/>
+    <text x="40" y="208" font-weight="600" class="ink">Why step 1 is first</text>
+    <text x="40" y="228" font-size="11.5" class="ink">A response that arrives after the erase is saved by its action. Then data from</text>
+    <text x="40" y="244" font-size="11.5" class="ink">before clear all is in the empty database again.</text>
+  </g>
+</svg>
