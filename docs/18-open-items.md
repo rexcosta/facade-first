@@ -5,8 +5,8 @@ The team did not make a decision about these items. Until there is a decision, t
 - [ ] **Test procedure for each layer.** *Not a decision:* use fakes for the network and database interfaces. Use a database in memory for the tests of repositories and actions. This is only a start.
 - [ ] **Configuration and environments.** How does the entry point get the environment data (server URLs and flags)?
 - [ ] **Rules for logs.** Which layers write which data to the log? There is one rule: do not write tokens or personal data to the log.
-- [ ] **Rules for names and folders.** The last part of type names (`Repository`, `Action`, `UseCase`, `Facade`) and the folder layout for each feature. *Not a decision:* the proposal that follows uses the names of the Swift example.
-  - **Facade:** the name of the feature in plural and `Facade`, for example `ProductsFacade`.
+- [ ] **Rules for names and folders.** The last part of type names (`Repository`, `Action`, `UseCase`, `Facade`) and the folder layout for each feature. *Not a decision:* the list that follows is a possible rule. It uses the names of the Swift example.
+  - **Facade:** the name of the feature for more than one item and `Facade`, for example `ProductsFacade` ("Products", not "Product").
   - **Repository:** the name of the feature and `Repository`, for example `ProductsRepository`.
   - **Repository action:** a verb, the object, and `Action`, for example `UpdateProductAction`. The name tells the one write that the action does.
   - **Use case:** a verb, the object, and `UseCase`, for example `EstimateExpirationUseCase`. The name tells the product rule.

@@ -2,7 +2,7 @@
 
 ![The UI reaches the backend only through facades](diagrams/backend-layers.svg)
 
-*backend layers · calls run downward, events flow up through the facade*
+*backend layers · calls go down, events go up through the facade*
 
 The UI calls a facade. If a product rule is applicable, the facade calls a use case. If not, the facade calls a repository directly. The repository reads data from the data sources. It maps the data to models in the closure of the database ([section 6](06-models-and-mappers.md)).
 
