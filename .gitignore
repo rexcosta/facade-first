@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Swift and Xcode, for the examples
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcuserstate
