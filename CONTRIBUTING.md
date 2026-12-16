@@ -22,7 +22,8 @@ A change to a rule adds, removes, or changes a rule for the backend. Do these st
 1. Open a GitHub issue. Tell the team which rule you want to change, and the cause of the change.
 2. Wait for the decision of the team in the GitHub issue.
 3. If the team accepts the change, make a PR. Write the number of the GitHub issue in the PR.
-4. If the team does not make a decision, add the item to [Items without a decision](docs/18-open-items.md).
+4. If the team rejects the change, do not make a PR. The team closes the GitHub issue.
+5. If the team does not make a decision, make a PR that adds the item to [Items without a decision](docs/18-open-items.md). Write the number of the GitHub issue in the PR.
 
 ## Rules for the pages
 
@@ -42,7 +43,12 @@ All the text of this repository is in ASD-STE100 Simplified Technical English (S
 
 ### Install the STE checker
 
-The team recommends the `writing-ste` plugin for Claude Code. Its checker finds most STE errors before the review. The plugin operates on macOS. You must have Claude Code and the ASD-STE100 PDF file.
+The team recommends the `writing-ste` plugin for Claude Code. Its checker finds many STE errors before the review. You must have these items:
+
+- macOS. The plugin uses macOS to read the PDF file.
+- Python 3.9 or a higher version.
+- Claude Code 2.1.316 or a higher version.
+- The ASD-STE100 PDF file.
 
 1. Get the ASD-STE100 PDF file from [ASD](https://www.asd-ste100.org).
 2. Type this command in a Claude Code session:
@@ -60,7 +66,7 @@ If you cannot do the STE check, write the text in STE without the checker. Tell 
 
 ## Make a PR
 
-1. If you do not have permission to change this repository, make a copy of it in your GitHub account. On GitHub, the name of this copy is "fork".
+1. If you do not have permission to change this repository, make a copy of it in your GitHub account. On GitHub, the name of this copy is "fork". To make it, select "Fork" on the page of this repository.
 2. Make a branch from `main`. If you made a copy, make the branch in your copy.
 3. Make the change. Obey the [rules for the pages](#rules-for-the-pages).
 4. Do the STE check.

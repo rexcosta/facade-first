@@ -23,4 +23,4 @@ Refer to the [rules for the pages](https://github.com/rexcosta/facade-first/blob
 - [ ] If I added, removed, or moved a page, I changed `docs/README.md` and all the links to the page.
 - [ ] If I added, removed, or moved a page of section 4, I also changed the list in `docs/04-layers/README.md`.
 - [ ] If I changed a diagram, each shape and each `<text>` gets its colors from a `class`. The diagram keeps its two sets of colors.
-- [ ] I added each item that does not have a decision to `docs/18-open-items.md`.
+- [ ] If an item does not have a decision, I added it to `docs/18-open-items.md`.
