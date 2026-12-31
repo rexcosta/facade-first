@@ -27,4 +27,4 @@ Each method of the products facade sends one call to one part:
 - The products paginator uses the page method of the repository.
 - The event stream sends only the events of the Products feature from the event hub.
 
-The UI uses only the facade, the product model, the products paginator, the Products events, and the public error type. The UI makes one paginator for each list on the screen and tells it to load the next page.
+The UI uses only the facade, the product model, the products paginator, the Products events, and the public error type. The UI gets one paginator from the facade for each list on the screen. Then the UI tells the paginator to load the next page.
