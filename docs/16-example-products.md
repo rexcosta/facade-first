@@ -12,7 +12,7 @@ This is a product rule, thus it is a use case. The use case uses only models. It
 
 ## (c) Change a product: repository, action, transaction of the single writer, then an event
 
-The repository does the network part first. Then it gives the result to the action. The action does one transaction and rejects a write if its timestamp is before the timestamp in the database. It sends the event only after the commit. This feature uses network-first. A different offline-first feature can save locally first and sync after ([section 8](08-feature-modes.md)).
+The repository does the network part first. Then it gives the result to the action. The action does one transaction and rejects a write if its timestamp is before the timestamp in the database. It sends the event only after the commit. This feature uses network-first. A different offline-first feature can save locally first and then sync ([section 8](08-feature-modes.md)).
 
 ## (d) The paginator of the Products feature
 
@@ -27,4 +27,4 @@ Each method of the products facade sends one call to one part:
 - The products paginator uses the page method of the repository.
 - The event stream sends only the events of the Products feature from the event hub.
 
-The UI uses only the facade, the product model, the products paginator, the Products events, and the public error type. The UI makes one paginator for each list on the screen and tells it to load the next page.
+The UI uses only the facade, the product model, the products paginator, the Products events, and the public error type. The UI gets one paginator from the facade for each list on the screen. Then the UI tells the paginator to load the next page.

@@ -17,10 +17,10 @@ Refer to the [rules for the pages](https://github.com/rexcosta/facade-first/blob
 
 <!-- Put an "x" in each box that is correct for this PR. -->
 
-- [ ] I did the STE check of all the text that I changed.
-- [ ] I could not do the STE check. The reviewer must do the STE check.
+- [ ] The STE check included all the text that this PR changes.
+- [ ] The STE check was not possible. The reviewer must do the STE check.
 - [ ] Each page obeys the rules for the titles and the file names.
-- [ ] If I added, removed, or moved a page, I changed `docs/README.md` and all the links to the page.
-- [ ] If I added, removed, or moved a page of section 4, I also changed the list in `docs/04-layers/README.md`.
-- [ ] If I changed a diagram, each shape and each `<text>` gets its colors from a `class`. The diagram keeps its two sets of colors.
-- [ ] If an item does not have a decision, I added it to `docs/18-open-items.md`.
+- [ ] If this PR adds, removes, or moves a page, this PR also changes `docs/README.md` and all the links to the page.
+- [ ] If this PR adds, removes, or moves a page of section 4, this PR also changes the list in `docs/04-layers/README.md`.
+- [ ] If this PR changes a diagram, each shape and each `<text>` gets its colors from a `class`. The diagram keeps its two sets of colors.
+- [ ] If an item does not have a decision, this PR adds it to `docs/18-open-items.md`.

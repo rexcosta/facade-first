@@ -16,4 +16,4 @@
 - Call a different facade in the same module.
 - Call the HTTP client or an action directly.
 
-**Cancel.** Only the UI cancels requests. When a screen closes and the UI does not use the result, the UI cancels its request. The backend obeys and stops the request, but it does not cancel a task when a screen closes. But after the network step of a write is satisfactory, the app always saves the data locally, also if the UI cancels. If not, the server and the local database have different data until the next sync.
+**Cancel.** Only the UI and clear all ([section 15](../15-clear-all.md)) cancel requests. When a screen closes and the UI does not use the result, the UI cancels its request. The backend obeys and stops the request, but it does not cancel a task when a screen closes. But after the network step of a write is satisfactory, the app always saves the data locally, also if the UI cancels. If not, the server and the local database have different data until the next sync.

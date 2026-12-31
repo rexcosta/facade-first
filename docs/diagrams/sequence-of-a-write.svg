@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 404" width="760" height="404" role="img" aria-labelledby="title" font-size="13">
-  <title id="title">The network call ends before the transaction starts</title>
+  <title id="title">The repository completes the network call before the transaction starts</title>
   <style>
     svg { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
     .bg { fill: #ffffff; }
@@ -29,7 +29,7 @@
       <path d="M0 0L10 5L0 10z" class="head"/>
     </marker>
   </defs>
-  <text x="24" y="32" font-size="15" font-weight="600" class="ink">The network call ends before the transaction starts</text>
+  <text x="24" y="32" font-size="15" font-weight="600" class="ink">The repository completes the network call before the transaction starts</text>
   <g>
     <line x1="74" y1="92" x2="74" y2="380" class="line" stroke-dasharray="2 4"/>
     <line x1="194" y1="92" x2="194" y2="380" class="line" stroke-dasharray="2 4"/>

@@ -4,7 +4,7 @@
 
 Actions are the command side of a small version of CQRS. Reads stay as methods of the repository. Writes become small command objects. "Repository action" is a name from this team. Some types of clean architecture have "worker" objects that are almost the same. Command objects are also almost the same.
 
-**Can use:** the database interface (its transaction method), the event hub, and the data that the repository gives to it. This data can include a network result that the repository got before.
+**Can use:** the database interface (its transaction method), the event hub, and the data that the repository gives to it. This data can include a network result that the repository got before it called the action.
 
 **Do**
 

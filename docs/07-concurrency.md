@@ -13,7 +13,7 @@ The database layer controls the sequence of writes. It is a single writer: all w
 
 Correct: the repository gets the data from the network first. Then it gives the result to an action that writes it in one transaction. Incorrect: a network call in the write closure. This network call breaks the transaction. The design does not let the write closure wait, thus the compiler rejects the incorrect version.
 
-![The network call ends before the transaction starts](diagrams/sequence-of-a-write.svg)
+![The repository completes the network call before the transaction starts](diagrams/sequence-of-a-write.svg)
 
 *sequence of a write · network first, then one transaction, then the event*
 

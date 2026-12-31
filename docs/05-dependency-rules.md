@@ -1,6 +1,6 @@
 # 5. Rules for dependencies
 
-Calls go down. They do not go up, and they do not go from one facade to a different facade. If this table does not show a call, do not make that call.
+Calls go down. They do not go up, and they do not go from one facade to a different facade in the same module. If this table does not show a call, do not make that call.
 
 | Part | Can call | Must not call |
 | --- | --- | --- |
