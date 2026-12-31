@@ -1,6 +1,6 @@
 # 2. Summary
 
-![The UI reaches the backend only through facades](diagrams/backend-layers.svg)
+![The UI calls the backend only through facades](diagrams/backend-layers.svg)
 
 *backend layers · calls go down, events go up through the facade*
 

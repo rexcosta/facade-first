@@ -7,7 +7,7 @@ The UI reads from only three items: facade methods, paginators, and events. Ther
 | Data changed | The product list changed | The repository monitors the database and maps the results to models. The facade gives them as a stream | Offline-first features |
 | Something occurs | The sync completed, the session expired, the app could not send a file | The facade gives an event stream | All features |
 
-![Events go through one hub, and a facade gives only its events](diagrams/path-of-an-event.svg)
+![Events go through one event hub, and a facade gives only its events](diagrams/path-of-an-event.svg)
 
 *path of an event · senders, the event hub, facades, UI subscribers*
 

@@ -15,7 +15,7 @@ Facades do not call other facades. If one feature must have the data of a differ
 | Use the data of two features with a product rule | A use case uses the two repositories. The facade calls the use case. |
 | Do something when a different feature changes | Monitor the internal event hub. |
 
-![A facade gets the data of another feature from its repository](diagrams/data-of-a-different-feature.svg)
+![A facade gets the data of a different feature from its repository](diagrams/data-of-a-different-feature.svg)
 
 *data of a different feature · two permitted paths, one call that is not permitted*
 

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 240" width="760" height="240" role="img" aria-labelledby="title" font-size="13">
-  <title id="title">Events go through one hub, and a facade gives only its events</title>
+  <title id="title">Events go through one event hub, and a facade gives only its events</title>
   <style>
     svg { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
     .bg { fill: #ffffff; }
@@ -29,7 +29,7 @@
       <path d="M0 0L10 5L0 10z" class="head"/>
     </marker>
   </defs>
-  <text x="24" y="32" font-size="15" font-weight="600" class="ink">Events go through one hub, and a facade gives only its events</text>
+  <text x="24" y="32" font-size="15" font-weight="600" class="ink">Events go through one event hub, and a facade gives only its events</text>
   <g class="line" stroke-width="1.25">
     <path d="M184 100H208" marker-end="url(#events-arrow)"/>
     <path d="M184 188H208" marker-end="url(#events-arrow)"/>
@@ -69,11 +69,11 @@
   <g>
     <rect x="576" y="72" width="160" height="56" rx="8" class="line" stroke-width="1.25" stroke-dasharray="4 4"/>
     <text x="656" y="96" text-anchor="middle" font-weight="600" class="ink">UI subscriber</text>
-    <text x="656" y="112" text-anchor="middle" font-size="11.5" class="quiet">gets its own stream</text>
+    <text x="656" y="112" text-anchor="middle" font-size="11.5" class="quiet">gets a different stream</text>
   </g>
   <g>
     <rect x="576" y="160" width="160" height="56" rx="8" class="line" stroke-width="1.25" stroke-dasharray="4 4"/>
     <text x="656" y="184" text-anchor="middle" font-weight="600" class="ink">UI subscriber</text>
-    <text x="656" y="200" text-anchor="middle" font-size="11.5" class="quiet">gets its own stream</text>
+    <text x="656" y="200" text-anchor="middle" font-size="11.5" class="quiet">gets a different stream</text>
   </g>
 </svg>
