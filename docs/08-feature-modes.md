@@ -21,4 +21,4 @@ The two modes use different paths below the repository. The layers above the rep
 
 A feature with only local data (no API) uses a database-only repository. It operates as an offline-first feature without the network step.
 
-**Writes in an offline-first feature.** The developer selects one procedure for the feature. The developer can save locally first and sync after, or send to the network first and then save. Network-first is easier, but a change is possible only with a network connection. Local-first operates without a connection, but it must have rules for writes that wait and for different data. These rules do not have a decision ([section 18](18-open-items.md)).
+**Writes in an offline-first feature.** The developer selects one procedure for the feature. The developer can save locally first and then sync, or send to the network first and then save. Network-first is easier, but a change is possible only with a network connection. Local-first operates without a connection, but it must have rules for writes that wait and for different data. These rules do not have a decision ([section 18](18-open-items.md)).

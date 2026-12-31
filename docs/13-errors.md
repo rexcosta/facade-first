@@ -14,4 +14,4 @@ Each layer maps an error where the error occurs. The layer changes the error to 
 
 Errors have types. Each public operation, use case, and repository method declares that its only error type is the public error type. Network data sources declare that their only error type is the error type of the network layer. Thus, the compiler rejects a program that lets a different error go to the UI.
 
-The repository is the last location where errors change. Each repository method ends with a catch-all. The catch-all changes all errors from the layers below the repository into the public error type. Actions and the read and write closures of the database can give all error types. They give the errors from their closure, and only the repository calls them.
+The repository is the last location where errors change. Each repository method has a catch-all at its end. The catch-all changes all errors from the layers below the repository into the public error type. Actions and the read and write closures of the database can give all error types. They give the errors from their closure, and only the repository calls them.
