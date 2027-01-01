@@ -23,7 +23,12 @@ A change to a rule adds, removes, or changes a rule for the backend. Do these st
 2. Wait for the decision of the team in the GitHub issue.
 3. If the team accepts the change, make a PR. Write the number of the GitHub issue in the PR.
 4. If the team rejects the change, do not make a PR. The team closes the GitHub issue.
-5. If the team does not make a decision, make a PR that adds the item to [Items without a decision](docs/18-open-items.md). Write the number of the GitHub issue in the PR.
+5. If the team tells you that it cannot make a decision at this time, make a PR. The PR adds the item to [Items without a decision](docs/18-open-items.md). Write the number of the GitHub issue in the PR.
+6. An item stays in [Items without a decision](docs/18-open-items.md) until the team makes a decision. Then make a PR that removes the item from that page. If the team accepted the change, make the change in the same PR.
+
+### A change to the instructions
+
+Some files give instructions and are not pages of the rules. Examples are `CONTRIBUTING.md`, `README.md`, and the PR template. A change to these instructions is not a change to a rule for the backend. For this type of change, make a PR. Tell the team the cause of the change in the PR. A GitHub issue is not necessary.
 
 ## Rules for the pages
 
@@ -36,6 +41,10 @@ When you change a page, obey these rules:
 - Do not change a rule without a review. Add an item that does not have a decision to `docs/18-open-items.md`.
 - Each diagram is an `.svg` file in the `docs/diagrams` folder. The `<style>` section of each file has two sets of colors. The second set is for dark mode. Keep the two sets.
 - Each shape and each `<text>` of a diagram must get its colors from a `class` in the `<style>` section. Do not put a `fill` or `stroke` color on a shape or a `<text>`. That color does not change in dark mode.
+- The title of a diagram is in three locations. Keep the same title in the three locations:
+  - The `<title>` of the `.svg` file
+  - The first `<text>` of the `.svg` file
+  - The alternative text of the image in the page
 
 ## Write in STE
 
@@ -59,8 +68,13 @@ The team recommends the `writing-ste` plugin for Claude Code. Its checker finds 
 
 3. Make the dictionary file from the PDF file. Refer to the [instructions of the plugin](https://github.com/rexcosta/claude-kit/tree/main/plugins/writing-ste).
 4. To do the STE check of a file, write `Do the STE check of FILE` in a Claude Code session.
+5. To do the STE check of a text, write `Do the STE check of this text` in a Claude Code session. Then write the text.
 
 NOTE: The checker does not know the technical nouns of this repository, for example "facade", "paginator", and "use case". It shows an error for each of these words. These errors are not a problem. The plugin can add these words to your word list.
+
+NOTE: The checker examines only Markdown text. It does not examine the alternative text of an image, and it cannot examine an `.svg` file.
+
+For a diagram, do step 5 with the text of each `<title>` and each `<text>` of the `.svg` file. Also do step 5 with the alternative text of the image.
 
 If you cannot do the STE check, write the text in STE without the checker. Tell the reviewer about this in the PR. Then the reviewer does the STE check.
 
@@ -70,7 +84,7 @@ If you cannot do the STE check, write the text in STE without the checker. Tell 
 2. Make a branch from `main`. If you made a copy, make the branch in your copy.
 3. Make the change. Obey the [rules for the pages](#rules-for-the-pages).
 4. Do the STE check.
-5. Make a PR. GitHub puts the PR template in the text of the PR. Write the information in each part of the template.
+5. Make a PR. If you make the PR in a browser, GitHub puts the PR template in the text of the PR. If you use a different tool, put the text of `.github/pull_request_template.md` in the PR. Write the information in each part of the template.
 6. The team examines the PR. If the team wants changes, make the changes in the same branch.
 
 ## License
