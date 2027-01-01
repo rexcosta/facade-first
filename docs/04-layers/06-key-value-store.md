@@ -16,7 +16,7 @@ In the app, the key-value store uses the settings storage of the platform. In te
 **Do not**
 
 - Call the key-value store from a facade or a use case.
-- Keep lists in the key-value store, or data that you must sort or examine. Keep this data in the database.
+- Keep lists in the key-value store, or data that you must sort or examine. The database is the correct location for this data.
 - Keep a value that must change together with data in the database. The key-value store and the database cannot use the same transaction. Because of this, one write can be satisfactory and the other write can be unsatisfactory.
 - Keep tokens or credentials in the key-value store. The HTTP client does the authentication of requests ([section 14](../14-authentication.md)).
 

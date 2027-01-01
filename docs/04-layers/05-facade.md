@@ -8,7 +8,8 @@
 
 - Send each call to a part below the facade. Usually, one facade method is one call to a repository or a use case.
 - Give one public error type.
-- Make paginators and give event streams.
+- Make paginators.
+- Give event streams.
 
 **Do not**
 

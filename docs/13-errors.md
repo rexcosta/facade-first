@@ -6,8 +6,8 @@ Each layer maps an error where the error occurs. The layer changes the error to 
 
 | Layer | Error that it gives | Example |
 | --- | --- | --- |
-| Network | The error type of the network layer (internal) | Not found, no permission, no connection, decode error |
-| Database | The error type of the database layer (internal) | Save error, not found |
+| Network | The error type of the network layer (internal) | Not found, no permission, no connection, cannot decode |
+| Database | The error type of the database layer (internal) | Cannot save, not found |
 | Repository | The public error type, more accurate | The network error "not found" becomes "product not found" (with the ID of the product) |
 | Use case | The public error type | Cannot calculate an estimate of the expiry date |
 | Facade | Only the public error type | Gives it to the UI with no change |
