@@ -15,7 +15,7 @@ The two modes use different paths below the repository. The layers above the rep
 | Operates without a network connection | Yes | No |
 | Repository variant | Database and network | Network only |
 | Monitor "data changed" | Available (monitor the database) | Not available. Load the data again. |
-| Paginator closure | Get the page, an action adds it to the database, then read the items from the database. | Get the page and add its items in memory. |
+| Paginator closure | Get the page. An action adds it to the database. Then read the items from the database. | Get the page. Then add its items in memory. |
 
 **Do not use two modes in one feature.** If the product list is offline-first and the screen for one product is online, the two screens can show different data for the same item. Select one mode for all of the feature.
 
