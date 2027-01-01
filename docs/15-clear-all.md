@@ -11,4 +11,4 @@ Clear all is on the entry point, because it is for all features. It does its ste
 
 *clear all · 4 steps in their sequence*
 
-**Step 1 must be first.** The app can receive a network response after the database is empty. Then its action saves it and puts data from before clear all into the empty database. The single writer does writes in the sequence in which it receives them. Thus, a write that is in the queue after the erase operation also occurs. To prevent this, stop the requests and the sync before you erase the database.
+**Step 1 must be first.** The app can receive a network response after the database is empty. Then its action saves it and puts data from before clear all into the empty database. The single writer does writes in the sequence in which it receives them. Thus, a write that is in the queue after the write that erases the database also occurs. To prevent this, stop the requests and the sync before you erase the database.
