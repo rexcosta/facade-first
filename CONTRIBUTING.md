@@ -26,6 +26,10 @@ A change to a rule adds, removes, or changes a rule for the backend. Do these st
 5. If the team tells you that it cannot make a decision at this time, make a PR. The PR adds the item to [Items without a decision](docs/18-open-items.md). Write the number of the GitHub issue in the PR.
 6. An item stays in [Items without a decision](docs/18-open-items.md) until the team makes a decision. Then make a PR that removes the item from that page. If the team accepted the change, make the change in the same PR.
 
+### A change to the instructions
+
+Some files give instructions and are not pages of the rules. Examples are `CONTRIBUTING.md`, `README.md`, and the PR template. A change to these instructions is not a change to a rule for the backend. For this type of change, make a PR. Tell the team the cause of the change in the PR. A GitHub issue is not necessary.
+
 ## Rules for the pages
 
 When you change a page, obey these rules:
