@@ -41,6 +41,10 @@ When you change a page, obey these rules:
 - Do not change a rule without a review. Add an item that does not have a decision to `docs/18-open-items.md`.
 - Each diagram is an `.svg` file in the `docs/diagrams` folder. The `<style>` section of each file has two sets of colors. The second set is for dark mode. Keep the two sets.
 - Each shape and each `<text>` of a diagram must get its colors from a `class` in the `<style>` section. Do not put a `fill` or `stroke` color on a shape or a `<text>`. That color does not change in dark mode.
+- The title of a diagram is in three locations. Keep the same title in the three locations:
+  - The `<title>` of the `.svg` file
+  - The first `<text>` of the `.svg` file
+  - The alternative text of the image in the page
 
 ## Write in STE
 
@@ -64,8 +68,13 @@ The team recommends the `writing-ste` plugin for Claude Code. Its checker finds 
 
 3. Make the dictionary file from the PDF file. Refer to the [instructions of the plugin](https://github.com/rexcosta/claude-kit/tree/main/plugins/writing-ste).
 4. To do the STE check of a file, write `Do the STE check of FILE` in a Claude Code session.
+5. To do the STE check of a text, write `Do the STE check of this text` in a Claude Code session. Then write the text.
 
 NOTE: The checker does not know the technical nouns of this repository, for example "facade", "paginator", and "use case". It shows an error for each of these words. These errors are not a problem. The plugin can add these words to your word list.
+
+NOTE: The checker examines only Markdown text. It does not examine the alternative text of an image, and it cannot examine an `.svg` file.
+
+For a diagram, do step 5 with the text of each `<title>` and each `<text>` of the `.svg` file. Also do step 5 with the alternative text of the image.
 
 If you cannot do the STE check, write the text in STE without the checker. Tell the reviewer about this in the PR. Then the reviewer does the STE check.
 
