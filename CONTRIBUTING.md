@@ -84,7 +84,7 @@ If you cannot do the STE check, write the text in STE without the checker. Tell 
 2. Make a branch from `main`. If you made a copy, make the branch in your copy.
 3. Make the change. Obey the [rules for the pages](#rules-for-the-pages).
 4. Do the STE check.
-5. Make a PR. GitHub puts the PR template in the text of the PR. Write the information in each part of the template.
+5. Make a PR. If you make the PR in a browser, GitHub puts the PR template in the text of the PR. If you use a different tool, put the text of `.github/pull_request_template.md` in the PR. Write the information in each part of the template.
 6. The team examines the PR. If the team wants changes, make the changes in the same branch.
 
 ## License
