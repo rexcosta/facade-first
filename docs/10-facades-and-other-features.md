@@ -3,7 +3,7 @@
 There is one facade for each feature of the product team (for example products, orders, and session). There is not one facade for each screen or for each table. The entry point of a module makes all the facades of that module.
 
 - A facade can use many repositories and use cases. A facade is not always for only one repository.
-- The entry point contains the parts that all features use: the HTTP client that the app supplies, the database, the event hub, and clear all.
+- The entry point contains the parts that all features use. These parts are the HTTP client that the app supplies, the database, the key-value store, the event hub, and clear all.
 
 ## Data of a different feature in the same module
 

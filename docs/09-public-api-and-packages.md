@@ -7,7 +7,7 @@ If possible, the backend is a package. Only six groups of types are public. All 
 | Facades | Use cases |
 | Models | Repositories |
 | The public error type | Repository actions |
-| Paginator | Network, database, and key-value store protocols, and the types that do them |
+| Paginator | Network, database, and key-value store interfaces, and the types that do them |
 | Event types | Network objects and database objects |
 | The entry point (with its configuration type and the interfaces of the supplied dependencies) | Mappers, the event hub |
 
