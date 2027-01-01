@@ -1,6 +1,6 @@
 # 4.4 Use case
 
-**Function.** Apply a product rule. Make a use case only when there is a rule to apply.
+**Function.** Apply a product rule. If there is no rule to apply, do not make a use case.
 
 - "Get a product by its ID" is **not** a use case. The facade calls the repository directly.
 - "Calculate an estimate of the expiry date of a product at a temperature" **is** a use case.
