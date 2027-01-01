@@ -23,7 +23,8 @@ A change to a rule adds, removes, or changes a rule for the backend. Do these st
 2. Wait for the decision of the team in the GitHub issue.
 3. If the team accepts the change, make a PR. Write the number of the GitHub issue in the PR.
 4. If the team rejects the change, do not make a PR. The team closes the GitHub issue.
-5. If the team does not make a decision, make a PR that adds the item to [Items without a decision](docs/18-open-items.md). Write the number of the GitHub issue in the PR.
+5. If the team tells you that it cannot make a decision at this time, make a PR. The PR adds the item to [Items without a decision](docs/18-open-items.md). Write the number of the GitHub issue in the PR.
+6. An item stays in [Items without a decision](docs/18-open-items.md) until the team makes a decision. Then make a PR that removes the item from that page. If the team accepted the change, make the change in the same PR.
 
 ## Rules for the pages
 

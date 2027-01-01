@@ -10,6 +10,7 @@
 
 - [ ] A correction: a word, a link, an STE error, or a diagram
 - [ ] A change to a rule. GitHub issue: #
+- [ ] An item without a decision for `docs/18-open-items.md`. GitHub issue: #
 
 ## Rules for the pages
 
